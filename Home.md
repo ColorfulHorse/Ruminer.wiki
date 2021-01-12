@@ -4,6 +4,6 @@
 - 本地文字识别可能效果不如百度的，但是完全免费不计次数，自行斟酌  
 
 ## 各API申请方法如下
-### [申请百度OCR(文字识别)]()
-### [申请百度翻译]()
-### [申请腾讯翻译]()
+### [申请百度OCR(文字识别)](https://github.com/ColorfulHorse/Ruminer/wiki/%E7%99%BE%E5%BA%A6%E6%96%87%E5%AD%97%E8%AF%86%E5%88%ABapi%E7%94%B3%E8%AF%B7)
+### [申请百度翻译](https://github.com/ColorfulHorse/Ruminer/wiki/%E7%99%BE%E5%BA%A6%E7%BF%BB%E8%AF%91api%E7%94%B3%E8%AF%B7)
+### [申请腾讯翻译](https://github.com/ColorfulHorse/Ruminer/wiki/%E8%85%BE%E8%AE%AF%E7%BF%BB%E8%AF%91api%E7%94%B3%E8%AF%B7)
